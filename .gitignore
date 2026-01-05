@@ -1,0 +1,15 @@
+# Binaries
+/bin/
+
+# Go vendor
+/vendor/
+
+# OS
+*.DS_Store
+Thumbs.db
+
+# executables
+*.exe
+
+# IDE
+.vscode/
